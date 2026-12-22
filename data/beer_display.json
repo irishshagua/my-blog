@@ -54,7 +54,8 @@
             "description": "An Indian beer. One of them beers which is popular enough to travel cross border due to its blandness",
             "image_url": "https://baggotstreetwines.com/media/catalog/product/5/1/51-b1yw1wgl._ac_sx425__1.jpg",
             "country": "India",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Founders Brewery",
@@ -174,7 +175,9 @@
             "link": "https://ryeriverbrewingco.com/",
             "country": "Ireland",
             "bottle_label": "McGargles Knock Knock Ned's India Pale Ale",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf",
+            "volume_ml": 330
         },
         {
             "brand": "Thornbridge Brewery",
@@ -620,7 +623,8 @@
             "description": "Brewed with Mosaic hops and Golden Promise malt; originally released to support ArtPrize.",
             "link": "https://foundersbrewing.com/latest-news/2014/mosaic-promise-artprize-2014/",
             "country": "United States",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Jeju Beer Company",
@@ -629,7 +633,11 @@
             "description": "Wheat beer made with Jeju tangerine peel.",
             "link": "https://jeju-asean.org/wp-content/uploads/2024/02/Jeju-Beer-Company_Introduction-and-Products-List.pdf",
             "country": "South Korea",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf",
+            "abv": 5.3,
+            "volume_ml": 330,
+            "region": "Jeju Island"
         },
         {
             "brand": "Kona Brewing Company",
@@ -638,7 +646,8 @@
             "description": "Hawaii-origin island lager.",
             "link": "https://konabrewinghawaii.com/brews/longboard-island-lager",
             "country": "United States",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Kirin Brewery",
@@ -647,7 +656,8 @@
             "description": "First-press lager; country refers to the brand origin.",
             "link": "https://www.kirinichiban.com/product/",
             "country": "Japan",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "San Miguel Brewery (Hong Kong) / Shepherd Neame",
@@ -657,7 +667,8 @@
             "link": "https://mail.omni-trade.com/OMNITRADE_Operations/Beer___Sun_Lik.html",
             "country": "China",
             "region": "Hong Kong",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Einstök Ölgerð",
@@ -667,7 +678,8 @@
             "link": "https://einstokbeer.com/icelandic-toasted-porter/",
             "country": "Iceland",
             "abv": 6,
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Lagunitas Brewing Company",
@@ -676,7 +688,8 @@
             "description": "Label describes it as a fractional IPA.",
             "link": "https://www.lagunitas.nl/beer/daytime",
             "country": "United States",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Sierra Nevada Brewing Company",
@@ -687,7 +700,8 @@
             "country": "United States",
             "abv": 4.8,
             "volume_ml": 355,
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "La Trappe",
@@ -697,7 +711,8 @@
             "link": "https://www.trappist.be/en/products/beers/la-trappe/",
             "country": "Netherlands",
             "abv": 6.5,
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Eight Degrees Brewing",
@@ -707,7 +722,9 @@
             "link": "https://www.eightdegrees.ie/beers/bohemian/",
             "country": "Ireland",
             "abv": 4,
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf",
+            "volume_ml": 330
         },
         {
             "brand": "BrewDog",
@@ -718,7 +735,8 @@
             "country": "United Kingdom",
             "abv": 4.5,
             "region": "Scotland",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Kona Brewing Company",
@@ -729,7 +747,8 @@
             "country": "United States",
             "abv": 4.5,
             "volume_ml": 355,
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Birra del Borgo",
@@ -739,7 +758,8 @@
             "link": "https://birradelborgo.it/en/beers/reale/",
             "country": "Italy",
             "abv": 6.4,
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Huyghe Brewery",
@@ -748,7 +768,8 @@
             "description": "Recognisable painted bottle and pink elephant branding.",
             "link": "https://www.delirium.be/en/beers/delirium-tremens",
             "country": "Belgium",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Kona Brewing Company",
@@ -757,7 +778,8 @@
             "description": "Hawaii-origin golden ale.",
             "link": "https://konabrewinghawaii.com/brews/big-wave-golden-ale",
             "country": "United States",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Lucky Buddha Beer",
@@ -766,7 +788,8 @@
             "description": "Distinctive green glass bottle shaped like a laughing Buddha.",
             "link": "https://catalog.lwc.co.uk/lucky-buddha-beer-24-x-330ml/",
             "country": "China",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Mikkeller",
@@ -775,7 +798,8 @@
             "description": "Seasonal IPA brewed with ginger and pine needles; country refers to brewery brand origin.",
             "link": "https://untappd.com/b/mikkeller-hoppy-lovin-christmas/67458",
             "country": "Denmark",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Brahma",
@@ -784,7 +808,8 @@
             "description": "Brazilian lager brand; exact brewing location of this bottle is unverified.",
             "link": "https://www.worldbeerawards.com/winner-beer/silver-59286-world-beer-awards-2025",
             "country": "Brazil",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         },
         {
             "brand": "Anchor Brewing Company",
@@ -793,7 +818,73 @@
             "description": "IPA from the San Francisco brewery; distinct from Anchor Steam Beer.",
             "link": "https://www.beersyndicate.com/app/Beer/Details/23088",
             "country": "United States",
-            "photo_batch": "01"
+            "photo_batch": "01",
+            "shelf": "Top shelf"
+        },
+        {
+            "brand": "Brasserie Goudale",
+            "name": "Bière du Démon",
+            "style": "Strong blonde ale",
+            "description": "French strong blonde ale with a distinctive gold and red label.",
+            "link": "https://brasserie-goudale.com/en/beers/la-biere-du-demon/",
+            "country": "France",
+            "abv": 12,
+            "volume_ml": 330,
+            "photo_batch": "01",
+            "shelf": "Top shelf"
+        },
+        {
+            "brand": "Eight Degrees Brewing",
+            "name": "Galaxy Single Hop IPA",
+            "style": "Single-hop IPA",
+            "description": "Irish IPA showcasing the Galaxy hop; older purple Single Hop Series label.",
+            "country": "Ireland",
+            "abv": 5.7,
+            "volume_ml": 330,
+            "photo_batch": "01",
+            "shelf": "Top shelf"
+        },
+        {
+            "brand": "Mikkeller",
+            "name": "I Wish Gluten Free IPA",
+            "style": "IPA (gluten-free)",
+            "description": "Gluten-free IPA with a turquoise and yellow illustrated label; country is the brewery brand origin.",
+            "link": "https://untappd.com/b/mikkeller-i-wish-gluten-free-ipa/557137",
+            "country": "Denmark",
+            "abv": 5.5,
+            "photo_batch": "01",
+            "shelf": "Top shelf"
+        },
+        {
+            "brand": "Five Lamps Brewery",
+            "name": "Five Lamps Craft Lager",
+            "style": "Lager",
+            "description": "Dublin lager named after the city's Five Lamps landmark.",
+            "link": "https://5lamps.ie/",
+            "country": "Ireland",
+            "photo_batch": "01",
+            "shelf": "Top shelf"
+        },
+        {
+            "brand": "BrewDog",
+            "name": "Jack Hammer",
+            "style": "West Coast IPA",
+            "description": "IPA in the older green BrewDog label design.",
+            "link": "https://brewdog.com/products/jack-hammer",
+            "country": "United Kingdom",
+            "region": "Scotland",
+            "photo_batch": "01",
+            "shelf": "Top shelf"
+        },
+        {
+            "brand": "Amstel",
+            "name": "Amstel Beer",
+            "style": "Lager",
+            "description": "Dutch-origin lager brand founded in Amsterdam; exact brewing location of this bottle is unverified.",
+            "link": "https://www.amstelbier.co.uk/history",
+            "country": "Netherlands",
+            "photo_batch": "01",
+            "shelf": "Top shelf"
         }
     ]
 }
