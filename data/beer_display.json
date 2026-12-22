@@ -1423,6 +1423,258 @@
             "shelf": "Shelf 4",
             "photo_batch": "04",
             "link": "https://troublebrewing.ie/about/"
+        },
+        {
+            "brand": "Goose Island Beer Company",
+            "name": "Goose IPA",
+            "style": "American IPA",
+            "description": "Classic Goose Island IPA with Chinese-market label; actual brewing location unverified.",
+            "country": "United States",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://marena-lai.com/goose-island-china/"
+        },
+        {
+            "brand": "Anadolu Efes",
+            "name": "Efes Pilsener",
+            "style": "Pilsner lager",
+            "description": "Turkish-origin pilsener in the blue-label bottle.",
+            "country": "Turkey",
+            "shelf": "Shelf 5",
+            "photo_batch": "05"
+        },
+        {
+            "brand": "Sierra Nevada Brewing Company",
+            "name": "Pale Ale",
+            "style": "American pale ale",
+            "description": "Classic American pale ale in the green-label bottle.",
+            "country": "United States",
+            "shelf": "Shelf 5",
+            "photo_batch": "05"
+        },
+        {
+            "brand": "Meantime Brewing Company",
+            "name": "Coffee Porter",
+            "style": "Coffee porter",
+            "description": "London porter brewed with coffee.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://untappd.com/b/meantime-brewing-company-coffee-porter/12045",
+            "abv": 6,
+            "region": "England"
+        },
+        {
+            "brand": "Guinness",
+            "name": "Hop House 13 Lager",
+            "style": "Lager",
+            "description": "Guinness lager in the embossed bottle.",
+            "country": "Ireland",
+            "shelf": "Shelf 5",
+            "photo_batch": "05"
+        },
+        {
+            "brand": "Hoegaarden",
+            "name": "Hoegaarden Witbier",
+            "style": "Belgian witbier",
+            "description": "Belgian white wheat beer.",
+            "country": "Belgium",
+            "shelf": "Shelf 5",
+            "photo_batch": "05"
+        },
+        {
+            "brand": "Hawkstone",
+            "name": "Hawkstone Lager",
+            "style": "Lager",
+            "description": "English lager brand associated with Jeremy Clarkson.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "region": "England"
+        },
+        {
+            "brand": "BrewDog",
+            "name": "Punk IPA",
+            "style": "IPA",
+            "description": "Older blue Punk IPA label.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "region": "Scotland"
+        },
+        {
+            "brand": "Lexington Brewing & Distilling Company",
+            "name": "Kentucky Bourbon Barrel Ale",
+            "style": "Barrel-aged ale",
+            "description": "Ale aged in bourbon barrels; separate from Kentucky IPA.",
+            "country": "United States",
+            "shelf": "Shelf 5",
+            "photo_batch": "05"
+        },
+        {
+            "brand": "Beck's",
+            "name": "Beck's",
+            "style": "Pilsner lager",
+            "description": "German-origin lager in the green bottle with red key emblem.",
+            "country": "Germany",
+            "shelf": "Shelf 5",
+            "photo_batch": "05"
+        },
+        {
+            "brand": "Brasserie La Madelon",
+            "name": "La Madelon",
+            "style": "Blonde ale (probable)",
+            "description": "Craft beer from the Vosges; exact subvariant not fully legible.",
+            "country": "France",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://brasserie-lamadelon.fr/nos-bieres/",
+            "identification_status": "probable subvariant"
+        },
+        {
+            "brand": "Foster's",
+            "name": "Foster's Ice",
+            "style": "Ice lager",
+            "description": "Foster's Ice in clear glass; Australian brand origin.",
+            "country": "Australia",
+            "shelf": "Shelf 5",
+            "photo_batch": "05"
+        },
+        {
+            "brand": "Innis & Gunn",
+            "name": "Original",
+            "style": "Oak-aged ale",
+            "description": "Original oak-aged beer with older red-and-white label.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "region": "Scotland"
+        },
+        {
+            "brand": "Hardknott",
+            "name": "Azimuth IPA",
+            "style": "IPA",
+            "description": "Cumbrian IPA with directional branding.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://untappd.com/b/hardknott-azimuth-ipa/225875",
+            "abv": 5.8,
+            "region": "England"
+        },
+        {
+            "brand": "BrewDog",
+            "name": "Dead Pony Pale Ale",
+            "style": "Session pale ale",
+            "description": "Older green Dead Pony label.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "region": "Scotland"
+        },
+        {
+            "brand": "John Crabbie & Co.",
+            "name": "Crabbie's Original Alcoholic Ginger Beer",
+            "style": "Alcoholic ginger beer",
+            "description": "Ginger beer from the Edinburgh-origin brand; retained as part of the existing collection.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://www.diffordsguide.com/beer-wine-spirits/163/crabbies-alcoholic-ginger-beer",
+            "region": "Scotland"
+        },
+        {
+            "brand": "Killarney Brewing Company",
+            "name": "Golden Spear",
+            "style": "Blonde ale",
+            "description": "Killarney blonde ale with spear artwork.",
+            "country": "Ireland",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://bricin.ie/drinks-menus/"
+        },
+        {
+            "brand": "Brú Brewery",
+            "name": "Brú Dubh",
+            "style": "Nitro stout",
+            "description": "Irish craft nitro stout in the black-and-white bottle.",
+            "country": "Ireland",
+            "shelf": "Shelf 5",
+            "photo_batch": "05"
+        },
+        {
+            "brand": "Brehon Brewhouse",
+            "name": "Drumlin Irish Blonde Ale",
+            "style": "Blonde ale",
+            "description": "Drumlin range brewed by Brehon for Musgrave; potentially equivalent to Brehon Blonde.",
+            "country": "Ireland",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://www.irishfoodanddrink.com/suppliers/brehon-brewhouse/",
+            "identification_note": "Possible recipe/label variant of Brehon Blonde; kept separately until confirmed, both physical bottles retained."
+        },
+        {
+            "brand": "Brehon Brewhouse",
+            "name": "Brehon Blonde",
+            "style": "Blonde ale",
+            "description": "Brehon house blonde ale, older cream and black label.",
+            "country": "Ireland",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://brehonbrewhouse.ie/product/brehon-blonde-single-can-2/",
+            "volume_ml": 500
+        },
+        {
+            "brand": "Erdinger",
+            "name": "Urweisse",
+            "style": "Hefeweizen",
+            "description": "Traditional Bavarian-style wheat beer.",
+            "country": "Germany",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://erdinger.de/en-INT/beers/urweisse",
+            "volume_ml": 500
+        },
+        {
+            "brand": "Killarney Brewing Company",
+            "name": "Scarlet Pimpernel",
+            "style": "IPA",
+            "description": "Killarney IPA with scarlet artwork.",
+            "country": "Ireland",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://bricin.ie/drinks-menus/",
+            "volume_ml": 500
+        },
+        {
+            "brand": "Oileán Éadaigh West Mayo Brewery",
+            "name": "Clifford's Connacht Champion",
+            "style": "Golden ale",
+            "description": "Golden ale from the farm brewery in Islandeady, County Mayo.",
+            "country": "Ireland",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://www.mayonews.ie/news/somethings-brewing-in-islandeady-7526378"
+        },
+        {
+            "brand": "Little Island Brewing Company",
+            "name": "Kenmare Irish Pale Ale",
+            "style": "American pale ale",
+            "description": "Kenmare pale ale, documented as brewed and bottled at Brú.",
+            "country": "Ireland",
+            "shelf": "Shelf 5",
+            "photo_batch": "05",
+            "link": "https://untappd.com/w/little-island-brewing-company/114351/beer",
+            "abv": 5
+        },
+        {
+            "brand": "Guinness",
+            "name": "Guinness Golden Ale",
+            "style": "Golden ale",
+            "description": "Golden ale in Guinness' historical brewing range.",
+            "country": "Ireland",
+            "shelf": "Shelf 5",
+            "photo_batch": "05"
         }
     ]
 }
