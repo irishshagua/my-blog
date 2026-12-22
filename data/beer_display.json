@@ -2195,6 +2195,153 @@
             "link": "https://untappd.com/w/tangque/540926",
             "shelf": "Shelf 8",
             "photo_batch": "08"
+        },
+        {
+            "brand": "Tsingtao Brewery",
+            "name": "Tsingtao Stout (黑啤)",
+            "style": "Stout",
+            "description": "Black and gold label on short brown glass bottle.",
+            "country": "China",
+            "shelf": "Shelf 10",
+            "photo_batch": "10"
+        },
+        {
+            "brand": "Mescan Brewery",
+            "name": "Westport No. 63 Blond Beer",
+            "style": "Belgian-style blonde ale",
+            "description": "White and blue Westport label with Mescan mountain logo.",
+            "country": "Ireland",
+            "shelf": "Shelf 10",
+            "photo_batch": "10"
+        },
+        {
+            "brand": "Bière du Patron",
+            "name": "Bière du Patron",
+            "style": "Blonde beer",
+            "description": "Short green glass bottle with illustrated label.",
+            "country": "France",
+            "shelf": "Shelf 10",
+            "photo_batch": "10",
+            "identification_note": "Product name legible; brewery not yet established."
+        },
+        {
+            "brand": "Brasserie de Bretagne",
+            "name": "Britt Blanche de Froment",
+            "style": "Wheat beer",
+            "description": "Blue and white puffin label.",
+            "country": "France",
+            "shelf": "Shelf 10",
+            "photo_batch": "10",
+            "abv": 4.8,
+            "volume_ml": 250,
+            "region": "Brittany",
+            "link": "https://www.produitenbretagne.bzh/nos-produits-bretons/biere-blanche-48-britt-0-25l/"
+        },
+        {
+            "brand": "Savanna",
+            "name": "Savanna Dry",
+            "style": "Cider",
+            "description": "Distinctive clear glass bottle with white oval label.",
+            "country": "South Africa",
+            "shelf": "Shelf 10",
+            "photo_batch": "10",
+            "beverage_type": "Cider"
+        },
+        {
+            "brand": "Mountain Man Brewing",
+            "name": "Green Bullet",
+            "style": "American pale ale",
+            "description": "Green illustrated label; Boston-style pale ale.",
+            "country": "Ireland",
+            "shelf": "Shelf 10",
+            "photo_batch": "10",
+            "abv": 4,
+            "link": "https://www.tastecork.ie/food-producers/mountain-man-brewing"
+        },
+        {
+            "brand": "Brasserie Pietra",
+            "name": "Colomba",
+            "style": "Wheat beer (bottom-fermented)",
+            "description": "Corsican white beer infused with herbs and spices.",
+            "country": "France",
+            "shelf": "Shelf 10",
+            "photo_batch": "10",
+            "abv": 5,
+            "region": "Corsica",
+            "link": "https://brasseriepietra.corsica/en/"
+        },
+        {
+            "brand": "Brooklyn Brewery",
+            "name": "East India Pale Ale",
+            "style": "IPA",
+            "description": "Green and red oval label.",
+            "country": "United States",
+            "shelf": "Shelf 10",
+            "photo_batch": "10",
+            "volume_ml": 355
+        },
+        {
+            "brand": "Kirin Brewery",
+            "name": "Kirin Beer Premium Lager",
+            "style": "Lager",
+            "description": "Red, gold and white kirin label.",
+            "country": "Japan",
+            "shelf": "Shelf 10",
+            "photo_batch": "10",
+            "abv": 5,
+            "volume_ml": 330,
+            "identification_note": "Label differs from Kirin Ichiban; catalogued as Kirin Lager, exact export-market recipe not confirmed."
+        },
+        {
+            "brand": "Galway Bay Brewery / Cigar City Brewing",
+            "name": "Phaethon",
+            "style": "IPA",
+            "description": "Collaboration with Cigar City Brewing, with orange and green illustrated label.",
+            "country": "Ireland",
+            "shelf": "Shelf 10",
+            "photo_batch": "10"
+        },
+        {
+            "brand": "Pokertree Brewing Company",
+            "name": "Ghrian Golden Ale",
+            "style": "Golden ale",
+            "description": "Illustrated blue and gold label from County Tyrone.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 10",
+            "photo_batch": "10",
+            "region": "Northern Ireland",
+            "abv": 4.5,
+            "link": "https://www.nigoodfood.com/wp-content/uploads/2016/02/FoodNI-Drinks-Guide-2016.pdf"
+        },
+        {
+            "brand": "Sharp's Brewery",
+            "name": "Wolf Rock",
+            "style": "Red IPA",
+            "description": "Silver label marked Rock, Cornwall.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 10",
+            "photo_batch": "10",
+            "region": "England",
+            "abv": 4.8
+        },
+        {
+            "brand": "Stone Barrel Brewing",
+            "name": "Boom",
+            "style": "Session IPA",
+            "description": "Original black and green illustrated label; later associated with Third Barrel.",
+            "country": "Ireland",
+            "shelf": "Shelf 10",
+            "photo_batch": "10",
+            "link": "https://thirdbarrel.com/our-beers/"
+        },
+        {
+            "brand": "Breda",
+            "name": "Breda Royal Lager",
+            "style": "Lager",
+            "description": "Green bottle with traditional red and white label.",
+            "country": "Netherlands",
+            "shelf": "Shelf 10",
+            "photo_batch": "10"
         }
     ]
 }
