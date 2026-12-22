@@ -52,7 +52,9 @@
             "name": "Kingfisher Premium",
             "style": "Lager",
             "description": "An Indian beer. One of them beers which is popular enough to travel cross border due to its blandness",
-            "image_url": "https://baggotstreetwines.com/media/catalog/product/5/1/51-b1yw1wgl._ac_sx425__1.jpg"
+            "image_url": "https://baggotstreetwines.com/media/catalog/product/5/1/51-b1yw1wgl._ac_sx425__1.jpg",
+            "country": "India",
+            "photo_batch": "01"
         },
         {
             "brand": "Founders Brewery",
@@ -169,7 +171,10 @@
             "style": "IPA",
             "description": "Rye River down the road. Good beers to be fair",
             "image_url": "https://www.amstein.ch/Htdocs/Images/IF_Bottle_700/128476.jpg",
-            "link": "https://ryeriverbrewingco.com/"
+            "link": "https://ryeriverbrewingco.com/",
+            "country": "Ireland",
+            "bottle_label": "McGargles Knock Knock Ned's India Pale Ale",
+            "photo_batch": "01"
         },
         {
             "brand": "Thornbridge Brewery",
@@ -607,6 +612,188 @@
             "style": "Lager",
             "description": "Original Czech blend",
             "image_url": "https://samson.cz/uploads/piva/nova/1795-neoros.png"
+        },
+        {
+            "brand": "Founders Brewing Company",
+            "name": "Mosaic Promise",
+            "style": "Single-hop pale ale",
+            "description": "Brewed with Mosaic hops and Golden Promise malt; originally released to support ArtPrize.",
+            "link": "https://foundersbrewing.com/latest-news/2014/mosaic-promise-artprize-2014/",
+            "country": "United States",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Jeju Beer Company",
+            "name": "Jeju Wit Ale",
+            "style": "Wheat beer",
+            "description": "Wheat beer made with Jeju tangerine peel.",
+            "link": "https://jeju-asean.org/wp-content/uploads/2024/02/Jeju-Beer-Company_Introduction-and-Products-List.pdf",
+            "country": "South Korea",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Kona Brewing Company",
+            "name": "Longboard Island Lager",
+            "style": "Lager",
+            "description": "Hawaii-origin island lager.",
+            "link": "https://konabrewinghawaii.com/brews/longboard-island-lager",
+            "country": "United States",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Kirin Brewery",
+            "name": "Kirin Ichiban",
+            "style": "Lager",
+            "description": "First-press lager; country refers to the brand origin.",
+            "link": "https://www.kirinichiban.com/product/",
+            "country": "Japan",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "San Miguel Brewery (Hong Kong) / Shepherd Neame",
+            "name": "Sun Lik Beer",
+            "style": "Lager",
+            "description": "Hong Kong beer brand; the label indicates production under licence. Exact brewing location of this bottle is unverified.",
+            "link": "https://mail.omni-trade.com/OMNITRADE_Operations/Beer___Sun_Lik.html",
+            "country": "China",
+            "region": "Hong Kong",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Einstök Ölgerð",
+            "name": "Icelandic Toasted Porter",
+            "style": "Porter",
+            "description": "Baltic-style porter brewed with roasted coffee.",
+            "link": "https://einstokbeer.com/icelandic-toasted-porter/",
+            "country": "Iceland",
+            "abv": 6,
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Lagunitas Brewing Company",
+            "name": "DayTime Ale",
+            "style": "Session IPA",
+            "description": "Label describes it as a fractional IPA.",
+            "link": "https://www.lagunitas.nl/beer/daytime",
+            "country": "United States",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Sierra Nevada Brewing Company",
+            "name": "Kellerweis",
+            "style": "Hefeweizen",
+            "description": "Bavarian-style wheat beer.",
+            "link": "https://sierranevada.com/visit/chico/taproom/brew-menu",
+            "country": "United States",
+            "abv": 4.8,
+            "volume_ml": 355,
+            "photo_batch": "01"
+        },
+        {
+            "brand": "La Trappe",
+            "name": "Blond",
+            "style": "Belgian-style blonde ale",
+            "description": "Blond Trappist beer from the Netherlands.",
+            "link": "https://www.trappist.be/en/products/beers/la-trappe/",
+            "country": "Netherlands",
+            "abv": 6.5,
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Eight Degrees Brewing",
+            "name": "Barefoot Bohemian Pilsner",
+            "style": "Czech-style pilsner",
+            "description": "Irish pilsner from Mitchelstown.",
+            "link": "https://www.eightdegrees.ie/beers/bohemian/",
+            "country": "Ireland",
+            "abv": 4,
+            "photo_batch": "01"
+        },
+        {
+            "brand": "BrewDog",
+            "name": "Santa Paws",
+            "style": "Scotch ale",
+            "description": "Scottish Christmas ale with heather honey.",
+            "link": "https://brewdogrecipes.com/recipes/santa-paws",
+            "country": "United Kingdom",
+            "abv": 4.5,
+            "region": "Scotland",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Kona Brewing Company",
+            "name": "Hanalei Island IPA",
+            "style": "Fruit IPA",
+            "description": "IPA with passion fruit, orange and guava; Hawaii-origin brand.",
+            "link": "https://www.konabrewingco.ch/pc/widely-available/",
+            "country": "United States",
+            "abv": 4.5,
+            "volume_ml": 355,
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Birra del Borgo",
+            "name": "ReAle",
+            "style": "IPA",
+            "description": "Italian IPA with a distinctive blue shield label.",
+            "link": "https://birradelborgo.it/en/beers/reale/",
+            "country": "Italy",
+            "abv": 6.4,
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Huyghe Brewery",
+            "name": "Delirium Tremens",
+            "style": "Belgian strong golden ale",
+            "description": "Recognisable painted bottle and pink elephant branding.",
+            "link": "https://www.delirium.be/en/beers/delirium-tremens",
+            "country": "Belgium",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Kona Brewing Company",
+            "name": "Big Wave Golden Ale",
+            "style": "Golden ale",
+            "description": "Hawaii-origin golden ale.",
+            "link": "https://konabrewinghawaii.com/brews/big-wave-golden-ale",
+            "country": "United States",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Lucky Buddha Beer",
+            "name": "Lucky Buddha",
+            "style": "Lager",
+            "description": "Distinctive green glass bottle shaped like a laughing Buddha.",
+            "link": "https://catalog.lwc.co.uk/lucky-buddha-beer-24-x-330ml/",
+            "country": "China",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Mikkeller",
+            "name": "Hoppy Lovin' Christmas",
+            "style": "IPA",
+            "description": "Seasonal IPA brewed with ginger and pine needles; country refers to brewery brand origin.",
+            "link": "https://untappd.com/b/mikkeller-hoppy-lovin-christmas/67458",
+            "country": "Denmark",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Brahma",
+            "name": "Brahma",
+            "style": "Lager",
+            "description": "Brazilian lager brand; exact brewing location of this bottle is unverified.",
+            "link": "https://www.worldbeerawards.com/winner-beer/silver-59286-world-beer-awards-2025",
+            "country": "Brazil",
+            "photo_batch": "01"
+        },
+        {
+            "brand": "Anchor Brewing Company",
+            "name": "Anchor IPA",
+            "style": "IPA",
+            "description": "IPA from the San Francisco brewery; distinct from Anchor Steam Beer.",
+            "link": "https://www.beersyndicate.com/app/Beer/Details/23088",
+            "country": "United States",
+            "photo_batch": "01"
         }
     ]
 }
