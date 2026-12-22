@@ -1879,15 +1879,15 @@
             "link": "https://untappd.com/b/kinnegar-brewing-white-rabbit/996012"
         },
         {
-            "brand": "Unknown",
-            "name": "Unidentified yellow illustrated bottle",
+            "brand": "Rye River Brewing Company",
+            "name": "Brewer's Special (limited small batch)",
             "style": "Unknown",
-            "description": "Tall dark glass bottle with yellow label, colourful doodles and small black circular emblem.",
-            "country": "Unknown",
+            "description": "Small-batch brewer's special confirmed by the collector. Large dark glass bottle with colourful illustrations on a yellow label.",
+            "country": "Ireland",
             "shelf": "Shelf 6",
             "photo_batch": "06",
-            "identification_status": "unresolved",
-            "identification_note": "Shelf 6 back row, fourth from left. Text not clear enough to establish brewery or beer."
+            "identification_status": "partially confirmed",
+            "identification_note": "Brewery and limited release confirmed by collector. Exact beer name, style and ABV are not established."
         },
         {
             "brand": "Adnams",
