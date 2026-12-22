@@ -346,7 +346,11 @@
             "style": "IPA",
             "description": "Lovely one from a brewery in a lovely part of the country. Nothing special about the bottle but a great beer",
             "image_url": "https://www.blacksbrewery.com/wp-content/uploads/2020/09/test-3.png",
-            "link": "https://www.blacksbrewery.com/beer/kpa-kinsale-pale-ale-2/"
+            "link": "https://www.blacksbrewery.com/beer/kpa-kinsale-pale-ale-2/",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "country": "Ireland",
+            "bottle_label": "KPA Kinsale Pale Ale"
         },
         {
             "brand": "Mahou",
@@ -692,7 +696,16 @@
             "link": "https://www.asahisuperdry.com/en-gb/home/",
             "country": "Japan",
             "shelf": "Shelf 2",
-            "photo_batch": "02"
+            "photo_batch": "02",
+            "additional_bottles": [
+                {
+                    "shelf": "Shelf 6",
+                    "photo_batch": "06",
+                    "bottle_label": "Asahi Super Dry (silver label, large brown bottle)",
+                    "duplicate_of": "Asahi Dry",
+                    "status": "retained as potential duplicate; collector prefers keeping variants for now"
+                }
+            ]
         },
         {
             "brand": "Caledonian Brewing Company",
@@ -1441,7 +1454,16 @@
             "description": "Turkish-origin pilsener in the blue-label bottle.",
             "country": "Turkey",
             "shelf": "Shelf 5",
-            "photo_batch": "05"
+            "photo_batch": "05",
+            "additional_bottles": [
+                {
+                    "shelf": "Shelf 6",
+                    "photo_batch": "06",
+                    "bottle_label": "Efes Pilsener (blue and white label)",
+                    "duplicate_of": "Efes Pilsener",
+                    "status": "retained as potential duplicate; collector prefers keeping variants for now"
+                }
+            ]
         },
         {
             "brand": "Sierra Nevada Brewing Company",
@@ -1675,6 +1697,247 @@
             "country": "Ireland",
             "shelf": "Shelf 5",
             "photo_batch": "05"
+        },
+        {
+            "brand": "Moosehead Breweries",
+            "name": "Moosehead Light",
+            "style": "Light lager",
+            "description": "Green bottle with blue and red moose label.",
+            "country": "Canada",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Labatt",
+            "name": "Labatt Ice",
+            "style": "Ice lager",
+            "description": "Green glass bottle with maple leaf label.",
+            "country": "Canada",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "volume_ml": 330,
+            "abv": 5
+        },
+        {
+            "brand": "Sharp's Brewery",
+            "name": "Chalky's Bite",
+            "style": "Belgian-style ale",
+            "description": "Bottle bearing a portrait of Chalky the dog.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "region": "England"
+        },
+        {
+            "brand": "Peroni",
+            "name": "Nastro Azzurro",
+            "style": "Pale lager",
+            "description": "Green glass bottle with white, red and blue label.",
+            "country": "Italy",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Mac's",
+            "name": "Hop Rocker Pilsener",
+            "style": "Pilsner",
+            "description": "Ribbed brown glass bottle with green label.",
+            "country": "New Zealand",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "volume_ml": 330
+        },
+        {
+            "brand": "Simonds Farsons Cisk",
+            "name": "Cisk Lager",
+            "style": "Lager",
+            "description": "Bottle with cream heritage-style label.",
+            "country": "Malta",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Birrificio Indipendente Elav",
+            "name": "Ultra Trail",
+            "style": "Ale",
+            "description": "Italian runner ale; the label mentions goji berries and ginger.",
+            "country": "Italy",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Wychwood Brewery",
+            "name": "Hobgoblin",
+            "style": "Ruby ale",
+            "description": "Original illustrated Hobgoblin bottle.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "region": "England"
+        },
+        {
+            "brand": "Kasztelan",
+            "name": "Kasztelan Jasne Pełne",
+            "style": "Pale lager",
+            "description": "White and red label with promotional neck band.",
+            "country": "Poland",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Tyskie",
+            "name": "Tyskie Gronie",
+            "style": "Pale lager",
+            "description": "White and red crown label.",
+            "country": "Poland",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "China Resources Snow Breweries",
+            "name": "Craftsmanship (匠心营造)",
+            "style": "Lager",
+            "description": "Dark embossed glass with a gold seal and traditional Chinese window lattice pattern.",
+            "country": "China",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "link": "https://www.crbeer.com.hk/lightCavalryProduct/2024-09-26/1191741.html",
+            "identification_note": "Matched to Tiger Pan's packaging design; exact ABV and edition not legible."
+        },
+        {
+            "brand": "Baltika Brewery",
+            "name": "Baltika No. 3 Classic",
+            "style": "Pale lager",
+            "description": "Blue label featuring the number 3.",
+            "country": "Russia",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "China Resources Snow Breweries",
+            "name": "Snow Beer Classic (雪花啤酒)",
+            "style": "Pale lager",
+            "description": "Large bottle with cream, red and gold Chinese heritage label.",
+            "country": "China",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "identification_note": "Label matches Snow Beer heritage/classic packaging; exact subvariant and ABV unreadable."
+        },
+        {
+            "brand": "Tiger Beer",
+            "name": "Tiger Beer",
+            "style": "Pale lager",
+            "description": "Blue label with tiger and palm trees.",
+            "country": "Singapore",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Brú Brewery",
+            "name": "Brú Rí",
+            "style": "IPA",
+            "description": "White and blue Irish Craft IPA label.",
+            "country": "Ireland",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Aldaris",
+            "name": "Zelta",
+            "style": "Pale lager",
+            "description": "Silver neck foil and gold-toned Zelta label.",
+            "country": "Latvia",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Brasserie Castelain",
+            "name": "Ch'ti Blonde",
+            "style": "Bière de garde",
+            "description": "Large bottle with yellow Ch'ti Blonde label.",
+            "country": "France",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Kompania Piwowarska",
+            "name": "Dębowe Dojrzałe Mocne",
+            "style": "Strong lager",
+            "description": "Dark label with golden oak tree.",
+            "country": "Poland",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Kinnegar",
+            "name": "White Rabbit",
+            "style": "Session white IPA",
+            "description": "Older black and white Kinnegar special release label.",
+            "country": "Ireland",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "link": "https://untappd.com/b/kinnegar-brewing-white-rabbit/996012"
+        },
+        {
+            "brand": "Unknown",
+            "name": "Unidentified yellow illustrated bottle",
+            "style": "Unknown",
+            "description": "Tall dark glass bottle with yellow label, colourful doodles and small black circular emblem.",
+            "country": "Unknown",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "identification_status": "unresolved",
+            "identification_note": "Shelf 6 back row, fourth from left. Text not clear enough to establish brewery or beer."
+        },
+        {
+            "brand": "Adnams",
+            "name": "Ghost Ship",
+            "style": "Pale ale",
+            "description": "Blue label featuring a sailing ship.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "region": "England"
+        },
+        {
+            "brand": "Lech",
+            "name": "Lech Premium",
+            "style": "Pale lager",
+            "description": "Green glass bottle with green and white label.",
+            "country": "Poland",
+            "shelf": "Shelf 6",
+            "photo_batch": "06"
+        },
+        {
+            "brand": "Jack Cody's",
+            "name": "Puck Pilsner",
+            "style": "Pilsner",
+            "description": "Black label with illustrated goat.",
+            "country": "Ireland",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "link": "https://www.thetaste.ie/12-craft-beers-of-christmas-irishbeersnob"
+        },
+        {
+            "brand": "Clanconnel Brewing Company",
+            "name": "McGrath's No. 5 Irish Blonde Ale",
+            "style": "Blonde ale",
+            "description": "White label with yellow number 5.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "region": "Northern Ireland"
+        },
+        {
+            "brand": "Galway Hooker",
+            "name": "Irish Pale Ale",
+            "style": "Pale ale",
+            "description": "Burgundy sailing boat label.",
+            "country": "Ireland",
+            "shelf": "Shelf 6",
+            "photo_batch": "06",
+            "link": "https://galwayhooker.ie/our-beer/",
+            "identification_note": "Label appears to say Irish Pale Ale."
         }
     ]
 }
