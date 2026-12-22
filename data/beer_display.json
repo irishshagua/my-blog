@@ -1646,7 +1646,17 @@
             "description": "Ale aged in bourbon barrels; separate from Kentucky IPA.",
             "country": "United States",
             "shelf": "Shelf 5",
-            "photo_batch": "05"
+            "photo_batch": "05",
+            "additional_bottles": [
+                {
+                    "shelf": "Shelf 11",
+                    "photo_batch": "11",
+                    "bottle_label": "Kentucky Bourbon Barrel Ale (brown label)",
+                    "duplicate_of": "Kentucky Bourbon Barrel Ale",
+                    "status": "retained as potential duplicate",
+                    "abv": 8.2
+                }
+            ]
         },
         {
             "brand": "Beck's",
@@ -2342,6 +2352,125 @@
             "country": "Netherlands",
             "shelf": "Shelf 10",
             "photo_batch": "10"
+        },
+        {
+            "brand": "Founders Brewing Company",
+            "name": "Porter",
+            "style": "Porter",
+            "description": "Dark label with portrait artwork.",
+            "country": "United States",
+            "shelf": "Shelf 11",
+            "photo_batch": "11"
+        },
+        {
+            "brand": "Boxing Cat Brewery",
+            "name": "First Blood (第一血)",
+            "style": "Amber lager",
+            "description": "Red illustrated boxing cat label; brewed with Chinese red dates.",
+            "country": "China",
+            "shelf": "Shelf 11",
+            "photo_batch": "11",
+            "link": "https://test.smzdm.com/p/8937/"
+        },
+        {
+            "brand": "Founders Brewing Company",
+            "name": "Dirty Bastard",
+            "style": "Scotch ale",
+            "description": "Brown illustrated label.",
+            "country": "United States",
+            "shelf": "Shelf 11",
+            "photo_batch": "11"
+        },
+        {
+            "brand": "Augustiner-Bräu München",
+            "name": "Edelstoff",
+            "style": "Export lager",
+            "description": "Black and gold label with November 2014 date marking.",
+            "country": "Germany",
+            "shelf": "Shelf 11",
+            "photo_batch": "11",
+            "abv": 5.6,
+            "volume_ml": 500,
+            "bottle_date_marking": "11.14"
+        },
+        {
+            "brand": "Leffe",
+            "name": "Leffe Blonde",
+            "style": "Abbey blonde ale",
+            "description": "Gold label with abbey artwork.",
+            "country": "Belgium",
+            "shelf": "Shelf 11",
+            "photo_batch": "11"
+        },
+        {
+            "brand": "Sapporo Breweries",
+            "name": "Sapporo Premium Beer",
+            "style": "Lager",
+            "description": "Black and silver label with gold star.",
+            "country": "Japan",
+            "shelf": "Shelf 11",
+            "photo_batch": "11",
+            "volume_ml": 330
+        },
+        {
+            "brand": "Brasseries Kronenbourg",
+            "name": "Kronenbourg 1664",
+            "style": "Lager",
+            "description": "Embossed green glass bottle with blue neck label.",
+            "country": "France",
+            "shelf": "Shelf 11",
+            "photo_batch": "11",
+            "abv": 5,
+            "volume_ml": 330
+        },
+        {
+            "brand": "Whitewater Brewery",
+            "name": "Belfast Lager",
+            "style": "Lager",
+            "description": "Yellow illustrated city label.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 11",
+            "photo_batch": "11",
+            "region": "Northern Ireland",
+            "link": "https://www.whitewaterbrewery.com/our-drinks/"
+        },
+        {
+            "brand": "Guinness",
+            "name": "Dublin Porter",
+            "style": "Porter",
+            "description": "Blue diamond label referencing a 1796 brewing source.",
+            "country": "Ireland",
+            "shelf": "Shelf 11",
+            "photo_batch": "11"
+        },
+        {
+            "brand": "Smithwicks",
+            "name": "Smithwick's Pale Ale",
+            "style": "Pale ale",
+            "description": "Green circular label with tower logo.",
+            "country": "Ireland",
+            "shelf": "Shelf 11",
+            "photo_batch": "11"
+        },
+        {
+            "brand": "Oileán Éadaigh West Mayo Brewery",
+            "name": "Clew Bay Sunset",
+            "style": "Irish red ale",
+            "description": "Red label with Clew Bay sunset artwork.",
+            "country": "Ireland",
+            "shelf": "Shelf 11",
+            "photo_batch": "11",
+            "link": "https://untappd.com/b/oilean-eadaigh-west-mayo-brewery-clew-bay-sunset/425320"
+        },
+        {
+            "brand": "Killarney Brewing Company",
+            "name": "Christmas Belgian Ale",
+            "style": "Belgian-style Christmas ale",
+            "description": "Santa Claus and holly illustrated label.",
+            "country": "Ireland",
+            "shelf": "Shelf 11",
+            "photo_batch": "11",
+            "abv": 6
         }
     ]
 }
