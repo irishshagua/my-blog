@@ -1,6 +1,7 @@
 ---
 title:         "My Beer Bottle Collection"
 type:          page
+layout:        beer-collection
 comments:      false
 showMeta:      false
 showActions:   false
@@ -11,7 +12,7 @@ coverSize:     partial
 metaAlignment: right
 ---
 
-On dislay in my house is the fruit of several years of foraging. Beer bottles from around the world. Each drank by myself
+On display in my house is the fruit of several years of foraging. Beer bottles from around the world. Each enjoyed by myself
 and each with their own story. See the collection below.
 
 {{< bottle_table >}}
