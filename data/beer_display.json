@@ -1938,6 +1938,136 @@
             "photo_batch": "06",
             "link": "https://galwayhooker.ie/our-beer/",
             "identification_note": "Label appears to say Irish Pale Ale."
+        },
+        {
+            "brand": "Evil Twin Brewing",
+            "name": "Yin",
+            "style": "Imperial stout",
+            "description": "Imperial Taiji Stout; dark geometric label, designed as a companion to Yang.",
+            "country": "Denmark",
+            "shelf": "Shelf 7",
+            "photo_batch": "07",
+            "abv": 10,
+            "volume_ml": 355,
+            "identification_note": "Brand founded in Denmark; this US-market 12 fl oz edition may have been brewed in Connecticut. Exact bottle production location not confirmed."
+        },
+        {
+            "brand": "Camerons Brewery",
+            "name": "Motörhead Röad Crew",
+            "style": "American pale ale",
+            "description": "Black and gold bottle featuring Motörhead's mascot.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 7",
+            "photo_batch": "07",
+            "region": "England",
+            "abv": 5
+        },
+        {
+            "brand": "Barcelona Beer Company",
+            "name": "Big Bear",
+            "style": "English pale ale",
+            "description": "Illustrated bear label designed by Brosmind.",
+            "country": "Spain",
+            "shelf": "Shelf 7",
+            "photo_batch": "07",
+            "abv": 6,
+            "link": "https://untappd.com/b/barcelona-beer-company-big-bear/1096817"
+        },
+        {
+            "brand": "Evil Twin Brewing",
+            "name": "Yang",
+            "style": "Imperial IPA",
+            "description": "Imperial Taiji India Pale Ale; light geometric label, designed as a companion to Yin.",
+            "country": "Denmark",
+            "shelf": "Shelf 7",
+            "photo_batch": "07",
+            "abv": 10,
+            "volume_ml": 355,
+            "identification_note": "Brand founded in Denmark; this US-market 12 fl oz edition may have been brewed in Connecticut. Exact bottle production location not confirmed."
+        },
+        {
+            "brand": "YellowBelly Beer",
+            "name": "Where's Wallonia?",
+            "style": "Farmhouse saison",
+            "description": "Yellow illustrated label inspired by a hidden-character puzzle.",
+            "country": "Ireland",
+            "shelf": "Shelf 7",
+            "photo_batch": "07",
+            "abv": 5.6,
+            "volume_ml": 330,
+            "link": "https://thebeernut.blogspot.com/2016/09/?m=0"
+        },
+        {
+            "brand": "Merrydown",
+            "name": "Gold Cider",
+            "style": "Cider",
+            "description": "Green glass bottle with black label; slightly sparkling cider.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 7",
+            "photo_batch": "07",
+            "region": "England",
+            "abv": 5,
+            "beverage_type": "Cider"
+        },
+        {
+            "brand": "SweetWater Brewing Company",
+            "name": "SweetWater IPA",
+            "style": "American IPA",
+            "description": "Yellow illustrated fishing label.",
+            "country": "United States",
+            "shelf": "Shelf 7",
+            "photo_batch": "07"
+        },
+        {
+            "brand": "Five Lamps Dublin Brewery",
+            "name": "Black Pitts Porter",
+            "style": "Porter",
+            "description": "Black label with ornate white lettering.",
+            "country": "Ireland",
+            "shelf": "Shelf 7",
+            "photo_batch": "07"
+        },
+        {
+            "brand": "Mariestads / Spendrups",
+            "name": "Mariestads Export",
+            "style": "Export lager",
+            "description": "Cream and burgundy heritage label.",
+            "country": "Sweden",
+            "shelf": "Shelf 7",
+            "photo_batch": "07",
+            "abv": 5.3,
+            "link": "https://www.systembolaget.se/produkt/ol/120003/"
+        },
+        {
+            "brand": "Shepherd Neame",
+            "name": "Bishops Finger",
+            "style": "Kentish strong ale",
+            "description": "Clear embossed bottle with purple and gold label.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 7",
+            "photo_batch": "07",
+            "region": "England",
+            "link": "https://www.shepherdneame.co.uk/beers/bishops-finger"
+        },
+        {
+            "brand": "Boon Rawd Brewery",
+            "name": "Singha",
+            "style": "Pale lager",
+            "description": "White and gold label with mythical lion.",
+            "country": "Thailand",
+            "shelf": "Shelf 7",
+            "photo_batch": "07"
+        },
+        {
+            "brand": "Hogs Back Brewery",
+            "name": "Montezuma's Chocolate Lager",
+            "style": "Chocolate lager",
+            "description": "Collaboration with chocolate maker Montezuma's, blue label.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 7",
+            "photo_batch": "07",
+            "region": "England",
+            "link": "https://www.allaboutbeer.net/review/montezumas-chocolate-lager/"
         }
     ]
 }
