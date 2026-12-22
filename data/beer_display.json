@@ -80,7 +80,7 @@
                     "photo_batch": "03",
                     "bottle_label": "Kingfisher Premium (green glass, different label)",
                     "duplicate_of": "Kingfisher Premium",
-                    "status": "retained pending collector decision"
+                    "status": "retained by collector as distinctive bottle variant"
                 }
             ]
         },
@@ -261,7 +261,7 @@
                     "photo_batch": "03",
                     "bottle_label": "Rye River Retro IPA",
                     "duplicate_of": "McGargles Knock Knock Ned's India Pale Ale",
-                    "status": "retained pending collector decision"
+                    "status": "retained by collector as distinctive bottle variant"
                 }
             ]
         },
@@ -1148,6 +1148,281 @@
             "link": "https://bellwoodsbrewery.com/products/jelly-king",
             "shelf": "Shelf 3",
             "photo_batch": "03"
+        },
+        {
+            "brand": "Ichnusa",
+            "name": "Ichnusa Non Filtrata",
+            "style": "Unfiltered lager",
+            "description": "Sardinian unfiltered lager.",
+            "country": "Italy",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "region": "Sardinia"
+        },
+        {
+            "brand": "Lagunitas Brewing Company",
+            "name": "Pils",
+            "style": "Czech-style pilsner",
+            "description": "Czech-style pilsner from Lagunitas.",
+            "country": "United States",
+            "shelf": "Shelf 4",
+            "photo_batch": "04"
+        },
+        {
+            "brand": "Anchor Brewing Company",
+            "name": "Go West! IPA",
+            "style": "IPA",
+            "description": "American IPA introduced in 2016.",
+            "country": "United States",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://www.brewbound.com/news/anchor-brewing-debuts-go-west-ipa/",
+            "abv": 6.7
+        },
+        {
+            "brand": "Red Stripe",
+            "name": "Red Stripe",
+            "style": "Lager",
+            "description": "Jamaican lager; label states brewed in Jamaica.",
+            "country": "Jamaica",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "abv": 4.7,
+            "volume_ml": 330
+        },
+        {
+            "brand": "Tooheys",
+            "name": "Tooheys New",
+            "style": "Lager",
+            "description": "Australian draught-style lager.",
+            "country": "Australia",
+            "shelf": "Shelf 4",
+            "photo_batch": "04"
+        },
+        {
+            "brand": "Birra Messina",
+            "name": "Birra Messina",
+            "style": "Lager",
+            "description": "Sicilian lager brand established in Messina in 1923.",
+            "country": "Italy",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://heinekenitalia.it/le-nostre-birre/i-nostri-brand/birra-messina/",
+            "abv": 4.7,
+            "region": "Sicily"
+        },
+        {
+            "brand": "Maredsous / Duvel Moortgat",
+            "name": "Maredsous Brune 8",
+            "style": "Belgian dubbel",
+            "description": "Brown abbey beer.",
+            "country": "Belgium",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "abv": 8
+        },
+        {
+            "brand": "Chimay",
+            "name": "Chimay Blue",
+            "style": "Belgian strong dark ale",
+            "description": "Dark Trappist beer from Scourmont Abbey.",
+            "country": "Belgium",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://chimay.com/en/taste/our-beers/",
+            "abv": 9
+        },
+        {
+            "brand": "Stella Artois",
+            "name": "Stella Artois",
+            "style": "Pilsner lager",
+            "description": "Belgian-origin lager in a small green bottle.",
+            "country": "Belgium",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "volume_ml": 250
+        },
+        {
+            "brand": "Rye River Brewing Company",
+            "name": "McGargles Gravy Maevey's Pilsner",
+            "style": "Pilsner",
+            "description": "Older McGargles-branded pilsner.",
+            "country": "Ireland",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://www.theormskirkbaron.com/2014/05/"
+        },
+        {
+            "brand": "Five Lamps Brewery",
+            "name": "The Liberties Dublin Ale",
+            "style": "Ale",
+            "description": "Dublin ale from the Five Lamps Brewery.",
+            "country": "Ireland",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://www.nakedwines.co.uk/products/5lampsbrewery-the5lampslibertiesdublinale"
+        },
+        {
+            "brand": "San Miguel (Mahou San Miguel)",
+            "name": "San Miguel Especial",
+            "style": "Lager",
+            "description": "Spanish-market San Miguel Especial lager; distinct from the Philippine Pale Pilsen.",
+            "country": "Spain",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://www.sanmiguel.com/en/beers/san-miguel-especial/"
+        },
+        {
+            "brand": "Eight Degrees Brewing",
+            "name": "Knockmealdown Porter",
+            "style": "Porter",
+            "description": "Older Knockmealdown porter label from Eight Degrees Brewing.",
+            "country": "Ireland",
+            "shelf": "Shelf 4",
+            "photo_batch": "04"
+        },
+        {
+            "brand": "BrewDog",
+            "name": "Fake Lager",
+            "style": "Bohemian-style pilsner",
+            "description": "BrewDog pilsner with its older graphic label.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "region": "Scotland"
+        },
+        {
+            "brand": "Birrificio Indipendente Elav",
+            "name": "Indie Ale",
+            "style": "Amber ale",
+            "description": "Amber ale from the independent brewery in Bergamo.",
+            "country": "Italy",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://birrificioelav.com/products/indie-ale"
+        },
+        {
+            "brand": "SweetWater Brewing Company",
+            "name": "Georgia Brown",
+            "style": "Brown ale",
+            "description": "Brown ale from the Atlanta-based brewery.",
+            "country": "United States",
+            "shelf": "Shelf 4",
+            "photo_batch": "04"
+        },
+        {
+            "brand": "Dos Equis",
+            "name": "Dos Equis Lager Especial",
+            "style": "Lager",
+            "description": "Mexican lager in the green XX bottle.",
+            "country": "Mexico",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "volume_ml": 325
+        },
+        {
+            "brand": "Cotton Ball Brewing Company",
+            "name": "Mayfield 5 Pilsner Lager",
+            "style": "Pilsner",
+            "description": "Pilsner from the Cotton Ball microbrewery in Cork.",
+            "country": "Ireland",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://www.cottonball.ie/"
+        },
+        {
+            "brand": "Worthington's / White Shield Brewery",
+            "name": "Red Shield",
+            "style": "Burton blonde ale",
+            "description": "Older Red Shield bottle from the Burton-on-Trent brewery.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://www.beeradvocate.com/beer/profile/3349/83837/",
+            "region": "England"
+        },
+        {
+            "brand": "Švyturys",
+            "name": "Baltijos Dark Red",
+            "style": "Märzen lager",
+            "description": "Dark red Oktoberfest-style lager from Klaipėda.",
+            "country": "Lithuania",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://www.carlsberggroup.com/products/svyturys/svyturys-baltijos/",
+            "abv": 5.8
+        },
+        {
+            "brand": "Carlow Brewing Company",
+            "name": "O'Hara's Irish Pale Ale",
+            "style": "Pale ale",
+            "description": "Irish pale ale from Carlow Brewing.",
+            "country": "Ireland",
+            "shelf": "Shelf 4",
+            "photo_batch": "04"
+        },
+        {
+            "brand": "Trouble Brewing",
+            "name": "Deception Golden Ale",
+            "style": "Golden ale",
+            "description": "Golden ale from the independent brewery in Kill, County Kildare.",
+            "country": "Ireland",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://troublebrewing.ie/about/"
+        },
+        {
+            "brand": "Carlow Brewing Company",
+            "name": "Curim Gold",
+            "style": "Wheat beer",
+            "description": "Celtic wheat beer from Carlow Brewing.",
+            "country": "Ireland",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://carlowbrewing.com/our-beers/curim-gold/"
+        },
+        {
+            "brand": "Bo Bristle Brewing Company",
+            "name": "Bristle IPA",
+            "style": "IPA",
+            "description": "IPA from Banagher, County Offaly.",
+            "country": "Ireland",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://www.irishexaminer.com/lifestyle/arid-20388097.html",
+            "abv": 5,
+            "volume_ml": 500
+        },
+        {
+            "brand": "Galway Bay Brewery",
+            "name": "Full Sail",
+            "style": "West Coast IPA",
+            "description": "Dry-hopped IPA from Galway Bay Brewery.",
+            "country": "Ireland",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://galwaybaybrewery.com/fullsail/"
+        },
+        {
+            "brand": "Clanconnel Brewing Company",
+            "name": "McGrath's No. 2 Irish Pale Ale",
+            "style": "Pale ale",
+            "description": "Northern Irish pale ale with the blue number 2 label, named for Master McGrath.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://untappd.com/b/clanconnel-brewing-co-mcgrath-s-mcgrath-s-irish-pale/1751711",
+            "region": "Northern Ireland"
+        },
+        {
+            "brand": "Trouble Brewing",
+            "name": "Kill Lager",
+            "style": "Lager",
+            "description": "Lager named for Kill, County Kildare.",
+            "country": "Ireland",
+            "shelf": "Shelf 4",
+            "photo_batch": "04",
+            "link": "https://troublebrewing.ie/about/"
         }
     ]
 }
