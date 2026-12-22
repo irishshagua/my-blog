@@ -125,7 +125,10 @@
             "style": "Lager",
             "description": "One of the older American breweries, unfortunately seems to be gone out of business. The beer has a nice story behind it",
             "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1240w,f_auto,q_auto:best/rockcms/2023-07/230712-Anchor-Steam-beer-ew-150p-172ea6.jpg",
-            "link": "https://www.anchorbrewing.com/our-beer/"
+            "link": "https://www.anchorbrewing.com/our-beer/",
+            "country": "United States",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Heineken",
@@ -424,7 +427,10 @@
             "style": "Lager",
             "description": "From Laos. Surprisingly common as I don't know anything else about Laos",
             "image_url": "https://www.totalwine.com/dynamic/490x/media/sys_master/twmmedia/h2e/h24/14160548495390.png",
-            "link": "https://www.beerlao.la/"
+            "link": "https://www.beerlao.la/",
+            "country": "Laos",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Chimay",
@@ -432,7 +438,10 @@
             "style": "Blonde",
             "description": "Belgian monk brew. Not super strong for a Belgian. Fairly common as well",
             "image_url": "https://nutsaboutwine.ie/wp-content/uploads/2020/11/chimay-gold-blonde.jpg",
-            "link": "https://chimay.com/en/discover/"
+            "link": "https://chimay.com/en/discover/",
+            "country": "Belgium",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Lagunitas",
@@ -440,7 +449,10 @@
             "style": "IPA",
             "description": "Lagunitas have tons of beers. They're all usually high quality and always have good graphics",
             "image_url": "https://kansasfoodmarket.com/cdn/shop/products/ci-lagunitas-hop-stoopid-f3be279d7a9aaae2_580x.png",
-            "link": "https://www.change.org/p/lagunitas-brewing-co-save-lagunitas-hop-stoopid"
+            "link": "https://www.change.org/p/lagunitas-brewing-co-save-lagunitas-hop-stoopid",
+            "country": "United States",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Lagunitas",
@@ -448,14 +460,20 @@
             "style": "IPA",
             "description": "Was very popular on the Dublin tech meetup scene for a while",
             "image_url": "https://www.liquor.com/thmb/BByfFp2SIMTxYd9nrN-EfiDAF_E=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/lagunitas_little-sumpin_main_720x720-9984734e779c4a8cb55864b69364b471.jpg",
-            "link": "https://lagunitas.com/beer/a-little-sumpin-sumpin/"
+            "link": "https://lagunitas.com/beer/a-little-sumpin-sumpin/",
+            "country": "United States",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Klassiek",
             "name": "Lager Beer",
             "style": "Lager",
             "description": "Think this was an aldi job. No idea who brews it",
-            "image_url": "https://assets.untappd.com/photos/2020_01_09/b4c5d976d7c16fa04daa6cd4f15f8839_640x640.jpg"
+            "image_url": "https://assets.untappd.com/photos/2020_01_09/b4c5d976d7c16fa04daa6cd4f15f8839_640x640.jpg",
+            "country": "Netherlands",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Lagunitas",
@@ -463,7 +481,10 @@
             "style": "IPA",
             "description": "This one is so popular it's actually available on tap in a good few places in Dublin. Lovely beer",
             "image_url": "https://cdn.webshopapp.com/shops/310202/files/427689312/650x750x2/lagunitas-ipa-355cl.jpg",
-            "link": "https://lagunitas.com/beer/ipa/"
+            "link": "https://lagunitas.com/beer/ipa/",
+            "country": "United States",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Hope",
@@ -471,7 +492,12 @@
             "style": "IPA",
             "description": "Savage artwork on this bottle",
             "image_url": "https://spoted.imgix.net/images/0ef0a06d04b6972146d101d7f9bdc7ec.jpg",
-            "link": "https://hopebeer.ie/portfolio-item/handsome-jack-ipa/"
+            "link": "https://hopebeer.ie/portfolio-item/handsome-jack-ipa/",
+            "country": "Ireland",
+            "shelf": "Shelf 2",
+            "photo_batch": "02",
+            "identification_note": "Probable match to Handsome Jack based on the visible Hope India Pale Ale side label and existing catalogue; front label not photographed.",
+            "identification_status": "probable"
         },
         {
             "brand": "The White Hag",
@@ -479,7 +505,10 @@
             "style": "Wheat Beer",
             "description": "Sligo brewery. Think they have the rights for the craft beer in Dublin airport T1. Decent beers to be fair",
             "image_url": "https://www.celticwhiskeyshop.com/image/data/Beer/White-Hag-Wit.jpg",
-            "link": "https://www.thewhitehag.com/product/fionnabhair-x-24-irish-wit-beer-330ml/"
+            "link": "https://www.thewhitehag.com/product/fionnabhair-x-24-irish-wit-beer-330ml/",
+            "country": "Ireland",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Lapin Kulta",
@@ -487,7 +516,10 @@
             "style": "Lager",
             "description": "A beer from Finland. The Lapin part means Lapland apparently.",
             "image_url": "https://produits.bienmanger.com/5841-0w600h600_Lapin_Kulta_Beer_Finland.jpg",
-            "link": "https://en.wikipedia.org/wiki/Lapin_Kulta"
+            "link": "https://en.wikipedia.org/wiki/Lapin_Kulta",
+            "country": "Finland",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Rolling Rock",
@@ -495,14 +527,20 @@
             "style": "Lager",
             "description": "Standard American Beer",
             "image_url": "https://static.wikia.nocookie.net/avgn/images/b/b3/Beer.png",
-            "link": "https://en.wikipedia.org/wiki/Rolling_Rock"
+            "link": "https://en.wikipedia.org/wiki/Rolling_Rock",
+            "country": "United States",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "To Ol",
             "name": "First Frontier",
             "style": "IPA",
             "description": "Danish brewery. Not sure if the Ol in the name is similar to the Irish ol and means drink or not",
-            "image_url": "https://s2.wine.style/images_gen/534/53459/0_0_prod_desktop.webp"
+            "image_url": "https://s2.wine.style/images_gen/534/53459/0_0_prod_desktop.webp",
+            "country": "Denmark",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Oranjeboom",
@@ -510,7 +548,10 @@
             "style": "Lager",
             "description": "Dutch brewery. Been around a while apparently. Think they're fairly common",
             "image_url": "https://www.uniteddutchbreweries.com/wp-content/uploads/2017/08/ob-package-landing.png",
-            "link": "https://www.oranjeboom1671.com/oranjeboom-beers-premium-lager/"
+            "link": "https://www.oranjeboom1671.com/oranjeboom-beers-premium-lager/",
+            "country": "Netherlands",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Omission Brewing",
@@ -518,7 +559,10 @@
             "style": "Lager",
             "description": "Some American brand. Not sure exactly were they're from",
             "image_url": "https://www.totalwine.com/dynamic/x1000,6pk/media/sys_master/twmmedia/h0c/h54/8799592644638.png",
-            "link": "https://www.drinkomission.com/"
+            "link": "https://www.drinkomission.com/",
+            "country": "United States",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Westmalle",
@@ -526,7 +570,10 @@
             "style": "Dubbel",
             "description": "Rocket fuel",
             "image_url": "https://nutsaboutwine.ie/wp-content/uploads/2020/11/westmalle-dubbel.jpeg",
-            "link": "https://www.trappistwestmalle.be/en/trappist-beer/"
+            "link": "https://www.trappistwestmalle.be/en/trappist-beer/",
+            "country": "Belgium",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Odell Brewing",
@@ -534,7 +581,10 @@
             "style": "IPA",
             "description": "Another Murican brand. Nice graphics on the beer",
             "image_url": "https://bevmo.com/cdn/shop/products/6fcc364c-9c1d-46e6-9825-ad403cd071e6.png",
-            "link": "https://www.odellbrewing.com/beer/ipa/"
+            "link": "https://www.odellbrewing.com/beer/ipa/",
+            "country": "United States",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Asahi",
@@ -542,49 +592,79 @@
             "style": "Lager",
             "description": "Japanese beer. Goes great with Sushi.",
             "image_url": "https://www.asahigroup-holdings.com/img/brand/img_superdry_en.png",
-            "link": "https://www.asahisuperdry.com/en-gb/home/"
+            "link": "https://www.asahisuperdry.com/en-gb/home/",
+            "country": "Japan",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Caledonian Brewing Company",
             "name": "Caledonian 80",
             "style": "Ale",
             "description": "Scottish beer",
-            "image_url": "https://cdn.diffords.com/contrib/bws/2017/10/59db9b032ffd9.jpg"
+            "image_url": "https://cdn.diffords.com/contrib/bws/2017/10/59db9b032ffd9.jpg",
+            "country": "United Kingdom",
+            "shelf": "Shelf 2",
+            "photo_batch": "02",
+            "region": "Scotland"
         },
         {
             "brand": "Hilden brewing Co",
             "name": "Titanic Quarter Beer",
             "style": "Ale",
             "description": "Belfast Beer",
-            "image_url": "https://cdn.beeradvocate.com/im/beers/54503.jpg"
+            "image_url": "https://cdn.beeradvocate.com/im/beers/54503.jpg",
+            "country": "United Kingdom",
+            "shelf": "Shelf 2",
+            "photo_batch": "02",
+            "region": "Northern Ireland"
         },
         {
             "brand": "Pearse Lyons Brewery",
             "name": "Foxes Rock",
-            "style": "IPA",
+            "style": "Pale ale",
             "description": "American style IPA from Dundalk",
-            "image_url": "https://shop.pearselyonsdistillery.com/cdn/shop/files/AmericanStyleIPA.png"
+            "image_url": "https://shop.pearselyonsdistillery.com/cdn/shop/files/AmericanStyleIPA.png",
+            "country": "Ireland",
+            "shelf": "Shelf 2",
+            "photo_batch": "02",
+            "bottle_label": "The Foxes Rock Irish Pale Ale",
+            "volume_ml": 500,
+            "abv": 4.5,
+            "identification_note": "Physical label shows Irish Pale Ale, not IPA; original description and image retained as historical metadata pending image correction."
         },
         {
             "brand": "Boyne Brewhouse",
             "name": "Pagans Pillar",
-            "style": "IPA",
+            "style": "Copper ale",
             "description": "Brewed with water from the river Boyne... maybe",
-            "image_url": "https://1.bp.blogspot.com/-sDDgQb_3Omw/Vyj6JkokIQI/AAAAAAAAKRU/O-ZqjGBtxmQ5L2y176zpCONi_dn4x4OmQCLcB/s1600/boyne_brewhouse_pagans_pillar.jpg"
+            "image_url": "https://1.bp.blogspot.com/-sDDgQb_3Omw/Vyj6JkokIQI/AAAAAAAAKRU/O-ZqjGBtxmQ5L2y176zpCONi_dn4x4OmQCLcB/s1600/boyne_brewhouse_pagans_pillar.jpg",
+            "country": "Ireland",
+            "shelf": "Shelf 2",
+            "photo_batch": "02",
+            "bottle_label": "Pagan's Pillar Sparkling Copper Ale",
+            "identification_note": "Style corrected from IPA to the wording visible on the bottle."
         },
         {
             "brand": "Knockout brewing",
             "name": "Middleweight IPA",
             "style": "IPA",
             "description": "Punchy Craft Beer... great tag line",
-            "image_url": "https://assets.untappd.com/photos/2020_03_28/e8409b3ca04825a899fd8a9aaa77af74_640x640.jpg"
+            "image_url": "https://assets.untappd.com/photos/2020_03_28/e8409b3ca04825a899fd8a9aaa77af74_640x640.jpg",
+            "country": "United Kingdom",
+            "shelf": "Shelf 2",
+            "photo_batch": "02",
+            "region": "Northern Ireland"
         },
         {
             "brand": "James Brown Brews",
             "name": "Rhubarb Tart IPA",
             "style": "IPA",
             "description": "Love the tart.... Not so sure about the beer",
-            "image_url": "https://i2.wp.com/www.wilsononwine.ie/wp-content/uploads/2016/01/DSCF6221-e1452272978969.jpg"
+            "image_url": "https://i2.wp.com/www.wilsononwine.ie/wp-content/uploads/2016/01/DSCF6221-e1452272978969.jpg",
+            "country": "Ireland",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Kaiserdom",
@@ -592,7 +672,10 @@
             "style": "Pilsener",
             "description": "German beer. Prob an Aldi job",
             "image_url": "https://d2td6mzj4f4e1e.cloudfront.net/wp-content/uploads/sites/8/2011/08/03/tesco-takes-on-kaiserdom-beers/Kaiserdom-pils.jpg",
-            "link": "https://kaiserdom.de/en/"
+            "link": "https://kaiserdom.de/en/",
+            "country": "Germany",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Wicklow Wolf",
@@ -600,21 +683,31 @@
             "style": "Ale",
             "description": "Wicklow Worlf are from Wicklow.... Shock Horror. They actually grow their own hops though",
             "image_url": "https://pintplease.s3.eu-west-1.amazonaws.com/beer/profile/wicklow_wolf_american_amber_31766-1.jpg",
-            "link": "https://wicklowwolf.com/beer/american-amber/"
+            "link": "https://wicklowwolf.com/beer/american-amber/",
+            "country": "Ireland",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Whitewater",
             "name": "Clough More - Heather IPA",
             "style": "IPA",
             "description": "Brewed in Count Down",
-            "image_url": "https://pintplease.s3.eu-west-1.amazonaws.com/beer/profile/heather_ipa_10560-48715236.jpeg"
+            "image_url": "https://pintplease.s3.eu-west-1.amazonaws.com/beer/profile/heather_ipa_10560-48715236.jpeg",
+            "country": "United Kingdom",
+            "shelf": "Shelf 2",
+            "photo_batch": "02",
+            "region": "Northern Ireland"
         },
         {
             "brand": "Budejovicke Pivo",
             "name": "1795",
             "style": "Lager",
             "description": "Original Czech blend",
-            "image_url": "https://samson.cz/uploads/piva/nova/1795-neoros.png"
+            "image_url": "https://samson.cz/uploads/piva/nova/1795-neoros.png",
+            "country": "Czechia",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         },
         {
             "brand": "Founders Brewing Company",
@@ -885,6 +978,27 @@
             "country": "Netherlands",
             "photo_batch": "01",
             "shelf": "Top shelf"
+        },
+        {
+            "brand": "Bud Spencer",
+            "name": "Bud Spencer Lager",
+            "style": "Lager",
+            "description": "Bottle features a portrait of Italian actor Bud Spencer.",
+            "link": "https://bud-power.com/products/the-legendary-bud-spencer-beer-24-bottles-x-33cl",
+            "country": "Italy",
+            "identification_note": "Brand origin Italy; exact producer and brewing location of this older bottle not verified.",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
+        },
+        {
+            "brand": "Cobra Beer",
+            "name": "Cobra Premium Beer",
+            "style": "Lager",
+            "description": "Indian-origin lager originally brewed in Bangalore for the British market; embossed bottle. Exact brewing location of this bottle unverified.",
+            "link": "https://www.cobrabeer.com/en/about",
+            "country": "India",
+            "shelf": "Shelf 2",
+            "photo_batch": "02"
         }
     ]
 }
