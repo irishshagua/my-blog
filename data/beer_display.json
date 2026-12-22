@@ -756,7 +756,16 @@
             "image_url": "https://s2.wine.style/images_gen/534/53459/0_0_prod_desktop.webp",
             "country": "Denmark",
             "shelf": "Shelf 2",
-            "photo_batch": "02"
+            "photo_batch": "02",
+            "additional_bottles": [
+                {
+                    "shelf": "Shelf 12",
+                    "photo_batch": "12",
+                    "bottle_label": "To Øl First Frontier IPA (white illustrated label)",
+                    "duplicate_of": "First Frontier",
+                    "status": "retained as potential duplicate"
+                }
+            ]
         },
         {
             "brand": "Oranjeboom",
@@ -2471,6 +2480,132 @@
             "shelf": "Shelf 11",
             "photo_batch": "11",
             "abv": 6
+        },
+        {
+            "brand": "Adnams",
+            "name": "Crystal Rye IPA",
+            "style": "Rye IPA",
+            "description": "Orange and blue illustrated Southwold label.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 12",
+            "photo_batch": "12",
+            "region": "England"
+        },
+        {
+            "brand": "BrewDog",
+            "name": "5 A.M. Saint",
+            "style": "Hoppy red ale",
+            "description": "Red and white vintage BrewDog label.",
+            "country": "United Kingdom",
+            "shelf": "Shelf 12",
+            "photo_batch": "12",
+            "region": "Scotland",
+            "abv": 5
+        },
+        {
+            "brand": "Boston Beer Company",
+            "name": "Samuel Adams Boston Lager",
+            "style": "Lager",
+            "description": "Classic blue and red Boston Lager label.",
+            "country": "United States",
+            "shelf": "Shelf 12",
+            "photo_batch": "12"
+        },
+        {
+            "brand": "Tsingtao Brewery",
+            "name": "Tsingtao Beer",
+            "style": "Pale lager",
+            "description": "Green glass bottle with traditional oval pavilion label.",
+            "country": "China",
+            "shelf": "Shelf 12",
+            "photo_batch": "12"
+        },
+        {
+            "brand": "Rye River Brewing Company",
+            "name": "McGargles Uncle Jim's Stout",
+            "style": "Stout",
+            "description": "Illustrated Uncle Jim label.",
+            "country": "Ireland",
+            "shelf": "Shelf 12",
+            "photo_batch": "12",
+            "abv": 4.5
+        },
+        {
+            "brand": "Chang",
+            "name": "Chang Beer",
+            "style": "Lager",
+            "description": "Brown bottle with gold neck label and two-elephant emblem.",
+            "country": "Thailand",
+            "shelf": "Shelf 12",
+            "photo_batch": "12"
+        },
+        {
+            "brand": "Rye River Brewing Company",
+            "name": "Colgans Wheat Beer",
+            "style": "Wheat beer",
+            "description": "Named for the Colgans of Kilcock, brewers in the 1700s according to the label. Brewed in Kilcock.",
+            "country": "Ireland",
+            "shelf": "Shelf 12",
+            "photo_batch": "12",
+            "abv": 5.5,
+            "volume_ml": 330,
+            "bottle_batch": "002",
+            "bottle_label": "Colgans Wheat Beer"
+        },
+        {
+            "brand": "9 White Deer Brewery",
+            "name": "Stag Bán",
+            "style": "Pale ale",
+            "description": "Green and white deer label; brewed in West Cork.",
+            "country": "Ireland",
+            "shelf": "Shelf 12",
+            "photo_batch": "12",
+            "link": "https://www.9whitedeer.ie/"
+        },
+        {
+            "brand": "Pearse Lyons Brewery",
+            "name": "Brown Bear IPA",
+            "style": "IPA",
+            "description": "Yellow illustrated bear label.",
+            "country": "Ireland",
+            "shelf": "Shelf 12",
+            "photo_batch": "12",
+            "abv": 5.2,
+            "volume_ml": 500,
+            "link": "https://untappd.com/b/pearse-lyons-brewery-brown-bear-ipa/1459897"
+        },
+        {
+            "brand": "Pearse Lyons Brewery",
+            "name": "Hop Seekers Crooked Creek Pale Ale",
+            "style": "Pale ale",
+            "description": "Purple landscape label.",
+            "country": "Ireland",
+            "shelf": "Shelf 12",
+            "photo_batch": "12",
+            "abv": 4.5,
+            "volume_ml": 500,
+            "link": "https://www.beeradvocate.com/brewery/57597/"
+        },
+        {
+            "brand": "JJ's Craft Brewing",
+            "name": "Balbec IPA",
+            "style": "IPA",
+            "description": "Dark green and cream label with hop motif; from Kilmallock, Co. Limerick.",
+            "country": "Ireland",
+            "shelf": "Shelf 12",
+            "photo_batch": "12",
+            "abv": 6,
+            "link": "https://jjscraftbrewing.ie/product/balbec-ipa/"
+        },
+        {
+            "brand": "Pearse Lyons Brewery / Station Works",
+            "name": "The Foxes Rock Stout",
+            "style": "Stout",
+            "description": "Cream and black fox label, distinct from Foxes Rock Pale Ale.",
+            "country": "Ireland",
+            "shelf": "Shelf 12",
+            "photo_batch": "12",
+            "link": "https://pearselyonsdistillery.com/wp-content/uploads/2023/10/Pearse-Lyons-DIstillery-Christmas-Catalogue-2023.pdf"
         }
     ]
 }
