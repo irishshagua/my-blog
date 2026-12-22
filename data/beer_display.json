@@ -6,7 +6,10 @@
             "style": "Lager",
             "description": "This was the most difficult bottle to get by far. It's from a brewery in North Korea and it needed to be shipped to Ireland via a hop in China (the only country the brewery deals with). A pretty normal tasting lager at the end of it but the historic charm is there for all to see",
             "image_url": "https://www.rfa.org/english/news/korea/north-korea-starts-selling-popular-beer-brand-in-china-04292016155521.html/north-korea-taedonggang-beer-border-village-aug11-2011.jpg",
-            "link": "https://untappd.com/b/taedonggang-beer-brewery-taedonggang-11p/1212036"
+            "link": "https://untappd.com/b/taedonggang-beer-brewery-taedonggang-11p/1212036",
+            "country": "North Korea",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Carlsberg",
@@ -14,14 +17,20 @@
             "style": "Lager",
             "description": "A fairly standard beer but the bottle is from a survival game that I loved as a kid. If you haven't played Fallout, you really should check it out.",
             "image_url": "https://assets.untappd.com/photos/2023_03_12/757dc14818f5c927eccd19264417281e_raw.jpg",
-            "link": "https://untappd.com/b/carlsberg-uk-fallout-beer/1293885"
+            "link": "https://untappd.com/b/carlsberg-uk-fallout-beer/1293885",
+            "country": "United Kingdom",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Barcelona Beer Co.",
             "name": "Miss Hops",
             "style": "IPA",
             "description": "Honestly can't remember where I got this beer. It's a hoppy blast. The brewery seems to have a good name",
-            "image_url": "https://assets.untappd.com/site/beer_logos/beer-1531252_bd43d_sm.jpeg"
+            "image_url": "https://assets.untappd.com/site/beer_logos/beer-1531252_bd43d_sm.jpeg",
+            "country": "Spain",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Brian & Stephen",
@@ -29,7 +38,10 @@
             "style": "Ale",
             "description": "This was a beer that I got to brew in Guinness' micro-brewery after winning a homebrew contest. Actually got distributed to a few pubs. Was great craic",
             "image_url": "https://res.cloudinary.com/irishshagua/image/upload/v1704539198/blog/side-projects/u48myewytljj8aj7xc9o.jpg",
-            "link": "https://www.nationalhomebrewclub.ie/wordpress/2015/09/smithwicks-homebrew-challenge/"
+            "link": "https://www.nationalhomebrewclub.ie/wordpress/2015/09/smithwicks-homebrew-challenge/",
+            "country": "Ireland",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Kinnegar",
@@ -37,7 +49,10 @@
             "style": "IPA",
             "description": "The most wonderfullest beer in the World",
             "image_url": "https://www.fairleys-wines.co.uk/image/cache/data/craft-beers/kinnegar-brewing/kinnegar-scraggy-bay-india-pale-ale-264x660.jpg",
-            "link": "https://www.kinnegarbrewing.ie/beers"
+            "link": "https://www.kinnegarbrewing.ie/beers",
+            "country": "Ireland",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Cass",
@@ -45,7 +60,10 @@
             "style": "Lager",
             "description": "A Korean staple beer. Probably the Bud of Korea",
             "image_url": "https://d2t3trus7wwxyy.cloudfront.net/catalog/product/8/0/80256318-cass-fresh--lager-beer-bot330ml.png",
-            "link": "https://www.beeradvocate.com/beer/profile/874/8750/"
+            "link": "https://www.beeradvocate.com/beer/profile/874/8750/",
+            "country": "South Korea",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "United Breweries",
@@ -55,7 +73,16 @@
             "image_url": "https://baggotstreetwines.com/media/catalog/product/5/1/51-b1yw1wgl._ac_sx425__1.jpg",
             "country": "India",
             "photo_batch": "01",
-            "shelf": "Top shelf"
+            "shelf": "Top shelf",
+            "additional_bottles": [
+                {
+                    "shelf": "Shelf 3",
+                    "photo_batch": "03",
+                    "bottle_label": "Kingfisher Premium (green glass, different label)",
+                    "duplicate_of": "Kingfisher Premium",
+                    "status": "retained pending collector decision"
+                }
+            ]
         },
         {
             "brand": "Founders Brewery",
@@ -63,7 +90,10 @@
             "style": "IPA",
             "description": "Founders are always hopped up to fuck. Very nice. But you'll regret it",
             "image_url": "https://foundersbrewing.com/wp-content/uploads/2018/06/Centennial-Shallow-Depth_INSTAGRAM_2-1024x1024.jpg",
-            "link": "https://foundersbrewing.com/our-beer/centennial-ipa/"
+            "link": "https://foundersbrewing.com/our-beer/centennial-ipa/",
+            "country": "United States",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Molson Coors",
@@ -71,15 +101,22 @@
             "style": "Wheat Beer",
             "description": "Horrible orange tinged yoke. Not great tbh",
             "image_url": "https://www.bluemoonbrewingcompany.com/sites/bluemoon/files/styles/beers/public/beers/2018-06/BlueMoon-BelgianWhite.png?itok=NZQsZ8D-",
-            "link": "https://www.bluemoonbrewingcompany.com/"
+            "link": "https://www.bluemoonbrewingcompany.com/",
+            "country": "United States",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "De Halve Maan",
-            "name": "Bruge Zot",
+            "name": "Brugse Zot Blond",
             "style": "Blonde",
             "description": "A local speciality from Bruge. Can't particularly say that the taste stands out but it was one of the easier to drink beers from Bruge.",
             "image_url": "https://www.brugsezot.be/sites/default/files/styles/ct_beer/public/2022-05/bz_blond_33cl_glas_1.png?itok=WJG-CmOj",
-            "link": "https://www.brugsezot.be/en"
+            "link": "https://www.brugsezot.be/en",
+            "country": "Belgium",
+            "shelf": "Shelf 3",
+            "photo_batch": "03",
+            "bottle_label": "Brugse Zot"
         },
         {
             "brand": "Barcelona Beer Co.",
@@ -87,15 +124,23 @@
             "style": "IPA",
             "description": "One of the colourful Barca Beer Co bottles. The bottles look cool. I'll give em that",
             "image_url": "https://thehousebeer.es/img/cervezas/20160214101621-52287.jpg",
-            "link": "https://www.barcelonabeercompany.com/product-page/cerdos-voladores-session-ipa"
+            "link": "https://www.barcelonabeercompany.com/product-page/cerdos-voladores-session-ipa",
+            "country": "Spain",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Black Sheep Brewery",
-            "name": "Dark IPA",
-            "style": "IPA",
+            "name": "Glug M'Glug",
+            "style": "Dark IPA",
             "description": "A Yorkshire beer with a good sense fun in the decoration",
             "image_url": "https://d2lhwe7okuon6r.cloudfront.net/media/productimages/148/31/751431.png",
-            "link": "https://www.blacksheepbrewery.com/"
+            "link": "https://www.blacksheepbrewery.com/",
+            "country": "United Kingdom",
+            "shelf": "Shelf 3",
+            "photo_batch": "03",
+            "region": "England",
+            "bottle_label": "Glug M'Glug Dark IPA"
         },
         {
             "brand": "Hop City Brewing",
@@ -103,21 +148,30 @@
             "style": "IPA",
             "description": "Canadian crowd. Funky bottle. IPA`liciousness",
             "image_url": "https://assets.untappd.com/site/beer_logos_hd/beer-562059_2f219_hd.jpeg",
-            "link": "https://www.hopcity.com/"
+            "link": "https://www.hopcity.com/",
+            "country": "Canada",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Barcelona Beer Co.",
             "name": "Piquenbauer",
             "style": "Wheat Beer",
             "description": "A beer dedicated to the Shakira shagger himself. Mr Gerrard",
-            "image_url": "https://birrapedia.com/img/modulos/cerveza/de3/barcelona-beer-company-piquenbauer_14676262548128_t.jpg"
+            "image_url": "https://birrapedia.com/img/modulos/cerveza/de3/barcelona-beer-company-piquenbauer_14676262548128_t.jpg",
+            "country": "Spain",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Barcelona Beer Co.",
             "name": "Nicotto",
             "style": "IPA",
             "description": "Japanese herb beer thingy",
-            "image_url": "https://assets.untappd.com/site/beer_logos/beer-1443166_f0198_sm.jpeg"
+            "image_url": "https://assets.untappd.com/site/beer_logos/beer-1443166_f0198_sm.jpeg",
+            "country": "Spain",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Anchor Brewing",
@@ -135,7 +189,11 @@
             "name": "Sagres",
             "style": "Lager",
             "description": "Portugese staple. Cheap and cheerful",
-            "image_url": "https://m.media-amazon.com/images/I/51K5DmCuCCL.__AC_SX342_SY445_QL70_ML2_.jpg"
+            "image_url": "https://m.media-amazon.com/images/I/51K5DmCuCCL.__AC_SX342_SY445_QL70_ML2_.jpg",
+            "country": "Portugal",
+            "shelf": "Shelf 3",
+            "photo_batch": "03",
+            "volume_ml": 1000
         },
         {
             "brand": "Brew Dog",
@@ -143,15 +201,25 @@
             "style": "IPA",
             "description": "Strong one. Whoosh",
             "image_url": "https://products3.imgix.drizly.com/ci-brew-dog-hardcore-ipa-10f7e249bd8fb53f.jpeg",
-            "link": "https://www.brewdog.com/uk/hardcore-ipa-single-can"
+            "link": "https://www.brewdog.com/uk/hardcore-ipa-single-can",
+            "country": "United Kingdom",
+            "shelf": "Shelf 3",
+            "photo_batch": "03",
+            "region": "Scotland"
         },
         {
-            "brand": "Heineken",
-            "name": "Kronenberg 1664",
-            "style": "Lager",
+            "brand": "Brasseries Kronenbourg",
+            "name": "1664 Premier Cru",
+            "style": "Strong lager",
             "description": "Cool blue bottle",
             "image_url": "https://i0.wp.com/thesportingbrews.com/wp-content/uploads/2018/04/kronenbourg-1664-blanc.jpg",
-            "link": "https://www.1664blanc.com/en"
+            "link": "https://untappd.com/b/brasseries-kronenbourg-1664-premier-cru/21249",
+            "country": "France",
+            "shelf": "Shelf 3",
+            "photo_batch": "03",
+            "abv": 6,
+            "bottle_label": "1664 Premier Cru",
+            "identification_note": "Label confirms Premier Cru in the blue bottle. Legacy entry was 'Kronenberg 1664' and linked to 1664 Blanc; legacy image may be wrong."
         },
         {
             "brand": "12th Abbey",
@@ -159,7 +227,10 @@
             "style": "Ale",
             "description": "Another brewrey which is closed AFAIK.",
             "image_url": "https://assets.untappd.com/photo/2016_09_16/6392050cb389326bff92912383b8512a_raw.jpeg",
-            "link": "https://untappd.com/w/12th-abbey-brewing/162662"
+            "link": "https://untappd.com/w/12th-abbey-brewing/162662",
+            "country": "Ireland",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Galway Hooker",
@@ -167,7 +238,10 @@
             "style": "Lager",
             "description": "Galway Hooker always have plenty of beers around. I think they own a few pubs in Dublin as well",
             "image_url": "https://pintplease.s3.eu-west-1.amazonaws.com/beer/profile/irish_dark_lager_186886-48461253.jpeg",
-            "link": "https://galwayhooker.ie/"
+            "link": "https://galwayhooker.ie/",
+            "country": "Ireland",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Rye River",
@@ -180,7 +254,16 @@
             "bottle_label": "McGargles Knock Knock Ned's India Pale Ale",
             "photo_batch": "01",
             "shelf": "Top shelf",
-            "volume_ml": 330
+            "volume_ml": 330,
+            "additional_bottles": [
+                {
+                    "shelf": "Shelf 3",
+                    "photo_batch": "03",
+                    "bottle_label": "Rye River Retro IPA",
+                    "duplicate_of": "McGargles Knock Knock Ned's India Pale Ale",
+                    "status": "retained pending collector decision"
+                }
+            ]
         },
         {
             "brand": "Thornbridge Brewery",
@@ -188,28 +271,42 @@
             "style": "IPA",
             "description": "Puts the Indian in IPA",
             "image_url": "https://thornbridgebrewery.co.uk/cdn/shop/products/Jaipur_bottle_x_3.jpg",
-            "link": "https://thornbridgebrewery.co.uk/collections/jaipur"
+            "link": "https://thornbridgebrewery.co.uk/collections/jaipur",
+            "country": "United Kingdom",
+            "shelf": "Shelf 3",
+            "photo_batch": "03",
+            "region": "England"
         },
         {
             "brand": "Grafters",
             "name": "Pale Ale",
-            "style": "IPA",
+            "style": "Pale ale",
             "description": "One of them made-to-order beers that Aldi/Lidl were selling. Think it was done by Rye River",
-            "image_url": "https://greenhouse.ie/wp-content/uploads/2020/04/grafters2.jpg"
+            "image_url": "https://greenhouse.ie/wp-content/uploads/2020/04/grafters2.jpg",
+            "country": "Ireland",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Hope Seeker",
             "name": "Deep Sea Double IPA",
             "style": "IPA",
             "description": "Think it's again a beer to order type thing",
-            "image_url": "https://blogger.googleusercontent.com/img/a/AVvXsEhSZRKa-AsG_c0kI0wActJo5T-pEFf8FRIQtEXS0P_PZ-DYj_Njj8erji5D5BHyH7bKtFiJz6AfPky6e9aEVwjoHn-aj3lH2ibr1BELw037SQtsR1LZT3Ra2aq0QqUkKe-Z3gcHBCP1VuKimdtltFIWsitE8_ciXD3Ww1oIakTUbquHyAZ32hA=w138-h200"
+            "image_url": "https://blogger.googleusercontent.com/img/a/AVvXsEhSZRKa-AsG_c0kI0wActJo5T-pEFf8FRIQtEXS0P_PZ-DYj_Njj8erji5D5BHyH7bKtFiJz6AfPky6e9aEVwjoHn-aj3lH2ibr1BELw037SQtsR1LZT3Ra2aq0QqUkKe-Z3gcHBCP1VuKimdtltFIWsitE8_ciXD3Ww1oIakTUbquHyAZ32hA=w138-h200",
+            "country": "Ireland",
+            "shelf": "Shelf 3",
+            "photo_batch": "03",
+            "volume_ml": 500
         },
         {
             "brand": "Baltika Brewery",
             "name": "Russian Hoppy Lager",
             "style": "Lager",
             "description": "No idea where this came from. Name just seemed cool",
-            "image_url": "https://pintplease.s3.eu-west-1.amazonaws.com/beer/profile/baltika_russian_hoppy_lager48_121623-1.jpg"
+            "image_url": "https://pintplease.s3.eu-west-1.amazonaws.com/beer/profile/baltika_russian_hoppy_lager48_121623-1.jpg",
+            "country": "Russia",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         },
         {
             "brand": "Vedett",
@@ -999,6 +1096,58 @@
             "country": "India",
             "shelf": "Shelf 2",
             "photo_batch": "02"
+        },
+        {
+            "brand": "Tsingtao Brewery",
+            "name": "Tsingtao White Beer",
+            "style": "Wheat beer",
+            "description": "Chinese white wheat beer (青岛啤酒 白啤).",
+            "country": "China",
+            "link": "https://design.museaward.com/winners-info.php?id=2786",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
+        },
+        {
+            "brand": "Imperial (CCU Argentina)",
+            "name": "Imperial Golden",
+            "style": "Golden ale",
+            "description": "Argentine Imperial Golden beer in clear glass; not the Costa Rican Imperial brand.",
+            "country": "Argentina",
+            "link": "https://untappd.com/b/compania-industrial-cervecera-s-a-ccu-argentina-imperial-golden/3536022",
+            "identification_note": "Brand and origin matched; bottle-specific ABV and size not confirmed.",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
+        },
+        {
+            "brand": "Unconfirmed",
+            "name": "Qingke Highland Barley Beer (青稞啤酒)",
+            "style": "Highland barley beer",
+            "description": "Chinese highland barley beer with green label; exact brewery and beer variant still to be confirmed.",
+            "country": "China",
+            "identification_status": "partial",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
+        },
+        {
+            "brand": "Weihenstephaner",
+            "name": "Hefeweissbier",
+            "style": "Hefeweizen",
+            "description": "Bavarian wheat beer from the Weihenstephan brewery.",
+            "country": "Germany",
+            "abv": 5.4,
+            "link": "https://www.weihenstephaner.de/unsere-biere/hefeweissbier",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
+        },
+        {
+            "brand": "Bellwoods Brewery",
+            "name": "Jelly King",
+            "style": "Dry-hopped sour ale",
+            "description": "Dry-hopped sour beer from Toronto, Canada.",
+            "country": "Canada",
+            "link": "https://bellwoodsbrewery.com/products/jelly-king",
+            "shelf": "Shelf 3",
+            "photo_batch": "03"
         }
     ]
 }
